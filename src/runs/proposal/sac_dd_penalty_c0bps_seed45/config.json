@@ -1,0 +1,57 @@
+{
+  "run_id": "sac_dd_penalty_c0bps_seed45",
+  "algo": "SAC",
+  "seed": 45,
+  "total_timesteps": 30000,
+  "feature_set": "market_pred",
+  "reward_mode": "log",
+  "reward_scale": 1.0,
+  "drawdown_penalty_lambda": 0.5,
+  "cost_rate": 0.0,
+  "cost_bps": 0.0,
+  "eval_test": true,
+  "env": {
+    "initial_cash": 100000.0,
+    "cost_rate": 0.0,
+    "cost_rates_bps": [
+      0,
+      5,
+      10
+    ],
+    "liquidate_at_end": true,
+    "risk_free_rate_annual": 0.0,
+    "reward_mode": "log",
+    "reward_scale": 1.0,
+    "vix_regime_threshold": 20.0
+  },
+  "splits": {
+    "train": [
+      "2016-01-01",
+      "2022-12-31"
+    ],
+    "val": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "test_frozen": [
+      "2025-01-01",
+      "2026-12-31"
+    ]
+  },
+  "net_arch": [
+    64,
+    64
+  ],
+  "device": "cpu",
+  "algo_config": {
+    "learning_rate": 0.0003,
+    "buffer_size": 20000,
+    "learning_starts": 500,
+    "batch_size": 128,
+    "tau": 0.005,
+    "gamma": 0.99,
+    "ent_coef": "auto"
+  },
+  "diag_interval": 1000,
+  "parent_checkpoint": null
+}

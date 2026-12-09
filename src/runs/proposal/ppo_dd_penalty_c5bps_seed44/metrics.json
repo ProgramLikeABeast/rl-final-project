@@ -1,0 +1,19 @@
+{
+  "num_steps": 500,
+  "first_decision_date": "2023-01-03",
+  "first_exec_date": "2023-01-04",
+  "last_settle_date": "2024-12-31",
+  "initial_cash": 100000.0,
+  "final_nav": 113519.99395547782,
+  "cumulative_return": 0.13519993955477827,
+  "annualized_return": 0.0659981944528405,
+  "annualized_volatility": 0.06364189394480131,
+  "sharpe_ratio": 1.0360240318640832,
+  "sharpe_rf_assumption_annual": 0.0,
+  "max_drawdown": -0.06549950983162911,
+  "avg_daily_turnover": 0.2475952684462724,
+  "total_fees": 6498.126588623945,
+  "avg_target_weight": 0.29602066999673843,
+  "avg_actual_weight": 0.29602066999673843,
+  "cost_rate_bps": 5.0
+}

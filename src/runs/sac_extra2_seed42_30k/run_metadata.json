@@ -1,0 +1,50 @@
+{
+  "run_id": "sac_extra2_seed42_30k",
+  "status": "completed",
+  "started_at_utc": "2026-12-08T21:04:09.048604+00:00",
+  "ended_at_utc": "2026-12-08T21:04:47.706930+00:00",
+  "algo": "SAC",
+  "implementation": "stable-baselines3 2.9.2 (SAC MlpPolicy, not from-scratch)",
+  "seed": 42,
+  "device": "cpu",
+  "feature_set": "extra2",
+  "obs_dim": 35,
+  "reward_mode": "simple",
+  "reward_scale": 1.0,
+  "requested_timesteps": 30000,
+  "actual_timesteps": 30000,
+  "gradient_updates": 29500,
+  "elapsed_seconds": 38.161513292230666,
+  "steps_per_second": 786.1323467512418,
+  "data_csv": "data/raw/spy_daily_raw.csv",
+  "data_sha256": "90c7ad8d4d3324630b8d867f5c705564d32f12db3671433eff45d63cd477758a",
+  "script_hashes": {
+    "trading_env.py": "64b7f58063767e8bdd1905a3c02b9ca5cc8a5e314282d00e546714e9e86f006b",
+    "features.py": "ac1678c49a9e60cce4f7473fc9a82f668acf2842a7d4073f3c9044c988321b45",
+    "evaluation.py": "cfeb33e5fb053f1a998b0f5ceee6b71286527bdf9a70fa519453fd8c95fed5c7",
+    "train_eval_rl.py": "8a70b6e7bdf316270b4d87662a4b435c9dbf44545eda5d6514ec0f2c375d25ce"
+  },
+  "library_versions": {
+    "stable_baselines3": "2.9.2",
+    "torch": "2.15.0",
+    "gymnasium": "1.4.0",
+    "numpy": "2.5.5"
+  },
+  "train_date_range": [
+    "2016-05-04",
+    "2022-12-30"
+  ],
+  "train_num_steps_per_episode": 1676,
+  "val_date_range": [
+    "2023-01-03",
+    "2024-12-31"
+  ],
+  "val_num_steps": 500,
+  "checkpoint_path": "/Users/yangxu/Documents/projects/mini-trading-bot/src/runs/sac_extra2_seed42_30k/sac_checkpoint.zip",
+  "replay_buffer_path": "/Users/yangxu/Documents/projects/mini-trading-bot/src/runs/sac_extra2_seed42_30k/sac_replay_buffer.pkl",
+  "replay_buffer_years": "2016-2022",
+  "parent_checkpoint": null,
+  "sac_target_entropy": -1.0,
+  "sac_final_ent_coef": 0.0001639115362195298,
+  "command": ".venv/bin/python src/scripts/train_eval_rl.py --algo sac --timesteps 30000 --seed 42 --run-id sac_extra2_seed42_30k --output-root /Users/yangxu/Documents/projects/mini-trading-bot/src/runs --reward-mode simple --reward-scale 1.0 --feature-set extra2"
+}

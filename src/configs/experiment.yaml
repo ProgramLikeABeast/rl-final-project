@@ -1,0 +1,47 @@
+project: "Splitting Money Between SPY and Cash with PPO and SAC (CS 5180)"
+ticker: "SPY"
+raw_csv: "data/raw/spy_daily_raw.csv"
+raw_metadata: "data/raw/spy_daily_raw.metadata.json"
+vix_csv: "data/raw/vix_daily_raw.csv"
+vix_metadata: "data/raw/vix_daily_raw.metadata.json"
+pred_csv: "data/processed/spy_up_prob.csv"
+
+splits:
+  train: ["2016-01-01", "2022-12-31"]
+  val: ["2023-01-01", "2024-12-31"]
+  test_frozen: ["2025-01-01", "2026-12-31"]
+
+env:
+  initial_cash: 100000.0
+  cost_rate: 0.001          # Default 10 bps one-way on actual traded notional
+  cost_rates_bps: [0, 5, 10]
+  liquidate_at_end: true
+  risk_free_rate_annual: 0.0 # Sharpe assumption: 0% cash interest
+  reward_mode: "log"         # Proposal Eq. (2): log(V_{t+1}/V_t) - lambda * max(0, d_{t+1}-d_t)
+  reward_scale: 1.0
+  vix_regime_threshold: 20.0
+
+training:
+  seed: 42
+  seeds: [42, 43, 44, 45, 46]
+  device: "cpu"
+  net_arch: [64, 64]
+  total_timesteps: 30000    # Shared environment interaction budget for PPO and SAC
+  drawdown_penalty_lambda: 1.0
+  sac:
+    learning_rate: 0.0003
+    buffer_size: 20000
+    learning_starts: 500
+    batch_size: 128
+    tau: 0.005
+    gamma: 0.99
+    ent_coef: "auto"
+  ppo:
+    learning_rate: 0.0003
+    n_steps: 512
+    batch_size: 64
+    n_epochs: 10
+    gamma: 0.99
+    gae_lambda: 0.95
+    clip_range: 0.2
+    ent_coef: 0.01

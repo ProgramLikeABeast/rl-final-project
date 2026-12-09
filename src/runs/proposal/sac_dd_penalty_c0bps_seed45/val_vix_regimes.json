@@ -1,0 +1,23 @@
+{
+  "threshold": 20.0,
+  "high_vix": {
+    "num_days": 67,
+    "cumulative_return": 0.020602643289484135,
+    "annualized_return": 0.07972143942577214,
+    "sharpe_ratio": 2.422816268622152,
+    "max_drawdown": -0.009142489501591466,
+    "avg_actual_weight": 0.14552749671153167,
+    "avg_daily_turnover": 0.12130401118215003,
+    "mean_vix": 22.237313398674353
+  },
+  "low_vix": {
+    "num_days": 433,
+    "cumulative_return": 0.07358069067444184,
+    "annualized_return": 0.042186308235094394,
+    "sharpe_ratio": 1.5565223089450868,
+    "max_drawdown": -0.02099489583726666,
+    "avg_actual_weight": 0.13376823060782347,
+    "avg_daily_turnover": 0.09221365027802574,
+    "mean_vix": 15.302471130053936
+  }
+}

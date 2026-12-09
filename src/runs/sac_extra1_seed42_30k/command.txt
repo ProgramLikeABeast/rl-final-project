@@ -1,0 +1,1 @@
+.venv/bin/python src/scripts/train_eval_rl.py --algo sac --timesteps 30000 --seed 42 --run-id sac_extra1_seed42_30k --output-root /Users/yangxu/Documents/projects/mini-trading-bot/src/runs --reward-mode simple --reward-scale 1.0 --feature-set extra1

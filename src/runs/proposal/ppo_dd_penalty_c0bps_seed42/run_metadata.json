@@ -1,0 +1,59 @@
+{
+  "run_id": "ppo_dd_penalty_c0bps_seed42",
+  "status": "completed",
+  "started_at_utc": "2026-12-09T01:28:34.475936+00:00",
+  "ended_at_utc": "2026-12-09T01:28:40.957047+00:00",
+  "algo": "PPO",
+  "implementation": "stable-baselines3 2.9.2 (PPO MlpPolicy, not from-scratch)",
+  "seed": 42,
+  "device": "cpu",
+  "feature_set": "market_pred",
+  "obs_dim": 25,
+  "reward_mode": "log",
+  "reward_scale": 1.0,
+  "drawdown_penalty_lambda": 0.5,
+  "cost_rate": 0.0,
+  "cost_bps": 0.0,
+  "requested_timesteps": 30000,
+  "actual_timesteps": 30208,
+  "gradient_updates": 590,
+  "elapsed_seconds": 6.342329625040293,
+  "steps_per_second": 4762.918641241086,
+  "data_csv": "data/raw/spy_daily_raw.csv",
+  "vix_csv": "data/raw/vix_daily_raw.csv",
+  "pred_csv": "data/processed/spy_up_prob.csv",
+  "data_sha256": "90c7ad8d4d3324630b8d867f5c705564d32f12db3671433eff45d63cd477758a",
+  "script_hashes": {
+    "trading_env.py": "d4d8df7d82b9a90de5d85e60ca50a3ebb25986202a3b4c934caa30782533c123",
+    "features.py": "e7653cbdfdc5a3ee97a44444d1b86acae18519cadab5c69fe54c99204629a843",
+    "evaluation.py": "f65954364892cedfe9a1cd78b699567804383cced3ca421788a2f339ebb74a3b",
+    "train_eval_rl.py": "cb9440ea6782ac0bc19db54b7d33423747f07bfed5092ae9f408ff87d1819a77"
+  },
+  "library_versions": {
+    "stable_baselines3": "2.9.2",
+    "torch": "2.15.0",
+    "gymnasium": "1.4.0",
+    "numpy": "2.5.5"
+  },
+  "train_date_range": [
+    "2016-05-04",
+    "2022-12-30"
+  ],
+  "train_num_steps_per_episode": 1676,
+  "val_date_range": [
+    "2023-01-03",
+    "2024-12-31"
+  ],
+  "val_num_steps": 500,
+  "test_date_range": [
+    "2025-01-02",
+    "2026-12-03"
+  ],
+  "checkpoint_path": "/Users/yangxu/Documents/projects/mini-trading-bot/src/runs/proposal/ppo_dd_penalty_c0bps_seed42/ppo_checkpoint.zip",
+  "replay_buffer_path": null,
+  "replay_buffer_years": null,
+  "parent_checkpoint": null,
+  "sac_target_entropy": null,
+  "sac_final_ent_coef": null,
+  "command": ".venv/bin/python src/scripts/train_eval_rl.py --algo ppo --timesteps 30000 --seed 42 --run-id ppo_dd_penalty_c0bps_seed42 --output-root /Users/yangxu/Documents/projects/mini-trading-bot/src/runs/proposal --reward-mode log --reward-scale 1.0 --drawdown-penalty 0.5 --cost-bps 0 --feature-set market_pred --eval-test"
+}

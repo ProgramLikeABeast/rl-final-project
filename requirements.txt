@@ -1,0 +1,14 @@
+# Core dependencies declared for mini-trading-bot (RL Final Project: SPY SAC vs PPO)
+# See requirements-lock.txt for exact resolved versions.
+torch
+numpy
+pandas
+scikit-learn
+gymnasium
+stable-baselines3
+yfinance
+matplotlib
+pyyaml
+pytest
+tensorboard
+pyarrow

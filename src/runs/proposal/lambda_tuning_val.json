@@ -1,0 +1,54 @@
+{
+  "selected_lambda": 0.5,
+  "criterion": "max_mean_val_sharpe_at_10bps",
+  "candidates": [
+    {
+      "lambda": 0.5,
+      "mean_val_sharpe": 0.5055931780372948,
+      "std_val_sharpe": 0.19531647950223388,
+      "mean_val_return": 0.02846452142423206,
+      "mean_val_max_dd": -0.04072588668573007,
+      "mean_val_turnover": 0.08636549113775058,
+      "seeds": [
+        42,
+        43
+      ]
+    },
+    {
+      "lambda": 1.0,
+      "mean_val_sharpe": 0.07101548994117907,
+      "std_val_sharpe": 0.4117501845999579,
+      "mean_val_return": -0.002940285971544554,
+      "mean_val_max_dd": -0.028133430813678084,
+      "mean_val_turnover": 0.04588353593932184,
+      "seeds": [
+        42,
+        43
+      ]
+    },
+    {
+      "lambda": 2.0,
+      "mean_val_sharpe": -0.4278801861595828,
+      "std_val_sharpe": 0.4278801861595828,
+      "mean_val_return": -0.015010990333287844,
+      "mean_val_max_dd": -0.015969752482197286,
+      "mean_val_turnover": 0.019775910839310264,
+      "seeds": [
+        42,
+        43
+      ]
+    },
+    {
+      "lambda": 5.0,
+      "mean_val_sharpe": -0.11679676315609225,
+      "std_val_sharpe": 0.11679676315609225,
+      "mean_val_return": -0.001487552456997665,
+      "mean_val_max_dd": -0.002773164411772111,
+      "mean_val_turnover": 0.0035554239094607062,
+      "seeds": [
+        42,
+        43
+      ]
+    }
+  ]
+}

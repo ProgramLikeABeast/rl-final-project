@@ -1,0 +1,57 @@
+Rc files read (in order):
+  NONE
+Latexmk: This is Latexmk, John Collins, 9 March 2026. Version 4.88.
+No existing .aux file, so I'll make a simple one, and require run of *latex.
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Category 'other':
+  Rerun of 'pdflatex' forced or previously required:
+    Reason or flag: 'Initial setup'
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -synctex=1 -interaction=nonstopmode -file-line-error -recorder  "/Users/yangxu/Documents/projects/mini-trading-bot/report/final-report.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(/Users/yangxu/Documents/projects/mini-trading-bot/report/final-report.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/size10.clo)) (./aaai2027.sty
+Conference Style for AAAI for LaTeX 2e
+(/usr/local/texlive/2026basic/texmf-dist/tex/generic/iftex/iftex.sty) (/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/fontenc.sty)
+
+! LaTeX Error: File `newtxtext.sty' not found.
+
+Type X to quit or <RETURN> to proceed,
+or enter new name. (Default extension: sty)
+
+Enter file name: 
+./aaai2027.sty:71: Emergency stop.
+<read *> 
+         
+l.71 \RequirePackage
+                    {helvet}^^M
+./aaai2027.sty:71:  ==> Fatal error occurred, no output PDF file produced!
+Transcript written on final-report.log.
+Latexmk: Getting log file 'final-report.log'
+Latexmk: Examining 'final-report.fls'
+Latexmk: Examining 'final-report.log'
+Latexmk: Missing input file 'newtxtext.sty' message in .log file:
+  ! LaTeX Error: File `newtxtext.sty' not found.
+Latexmk: Errors, so I did not complete making targets
+Collected error summary (may duplicate other messages):
+  pdflatex: Command for 'pdflatex' gave return code 1
+      Refer to 'final-report.log' and/or above output for details
+
+Latexmk: Sometimes, the -f option can be used to get latexmk
+  to try to force complete processing.
+  But normally, you will need to correct the file(s) that caused the
+  error, and then rerun latexmk.
+  In some cases, it is best to clean out generated files before rerunning
+  latexmk after you've corrected the files.

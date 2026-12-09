@@ -1,0 +1,1 @@
+.venv/bin/python src/scripts/train_eval_rl.py --algo ppo --timesteps 30000 --seed 46 --run-id ppo_market_pred_c10bps_seed46 --output-root /Users/yangxu/Documents/projects/mini-trading-bot/src/runs/proposal --reward-mode log --reward-scale 1.0 --drawdown-penalty 0.0 --cost-bps 10 --feature-set market_pred --eval-test

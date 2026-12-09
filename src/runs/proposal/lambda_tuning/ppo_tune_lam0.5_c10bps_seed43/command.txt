@@ -1,0 +1,1 @@
+.venv/bin/python src/scripts/train_eval_rl.py --algo ppo --timesteps 30000 --seed 43 --run-id ppo_tune_lam0.5_c10bps_seed43 --output-root /Users/yangxu/Documents/projects/mini-trading-bot/src/runs/proposal/lambda_tuning --reward-mode log --reward-scale 1.0 --drawdown-penalty 0.5 --cost-bps 10 --feature-set market_pred

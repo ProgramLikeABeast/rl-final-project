@@ -1,0 +1,50 @@
+{
+  "run_id": "ppo_extra_seed42_30k",
+  "status": "completed",
+  "started_at_utc": "2026-12-08T21:55:24.461780+00:00",
+  "ended_at_utc": "2026-12-08T21:55:30.516662+00:00",
+  "algo": "PPO",
+  "implementation": "stable-baselines3 2.9.2 (PPO MlpPolicy, not from-scratch)",
+  "seed": 42,
+  "device": "cpu",
+  "feature_set": "extra",
+  "obs_dim": 37,
+  "reward_mode": "simple",
+  "reward_scale": 1.0,
+  "requested_timesteps": 30000,
+  "actual_timesteps": 30208,
+  "gradient_updates": 590,
+  "elapsed_seconds": 5.489619540981948,
+  "steps_per_second": 5502.7492842603415,
+  "data_csv": "data/raw/spy_daily_raw.csv",
+  "data_sha256": "90c7ad8d4d3324630b8d867f5c705564d32f12db3671433eff45d63cd477758a",
+  "script_hashes": {
+    "trading_env.py": "64b7f58063767e8bdd1905a3c02b9ca5cc8a5e314282d00e546714e9e86f006b",
+    "features.py": "e1aa79c9fc0148b97a89bee4c6d489fee6e57b9a6971ffc403109ec23388a583",
+    "evaluation.py": "cfeb33e5fb053f1a998b0f5ceee6b71286527bdf9a70fa519453fd8c95fed5c7",
+    "train_eval_rl.py": "8a70b6e7bdf316270b4d87662a4b435c9dbf44545eda5d6514ec0f2c375d25ce"
+  },
+  "library_versions": {
+    "stable_baselines3": "2.9.2",
+    "torch": "2.15.0",
+    "gymnasium": "1.4.0",
+    "numpy": "2.5.5"
+  },
+  "train_date_range": [
+    "2016-05-04",
+    "2022-12-30"
+  ],
+  "train_num_steps_per_episode": 1676,
+  "val_date_range": [
+    "2023-01-03",
+    "2024-12-31"
+  ],
+  "val_num_steps": 500,
+  "checkpoint_path": "/Users/yangxu/Documents/projects/mini-trading-bot/src/runs/ppo_extra_seed42_30k/ppo_checkpoint.zip",
+  "replay_buffer_path": null,
+  "replay_buffer_years": null,
+  "parent_checkpoint": null,
+  "sac_target_entropy": null,
+  "sac_final_ent_coef": null,
+  "command": ".venv/bin/python src/scripts/train_eval_rl.py --algo ppo --timesteps 30000 --seed 42 --run-id ppo_extra_seed42_30k --output-root /Users/yangxu/Documents/projects/mini-trading-bot/src/runs --reward-mode simple --reward-scale 1.0 --feature-set extra"
+}

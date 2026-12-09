@@ -1,0 +1,58 @@
+{
+  "run_id": "ppo_market_c5bps_seed44",
+  "algo": "PPO",
+  "seed": 44,
+  "total_timesteps": 30000,
+  "feature_set": "market",
+  "reward_mode": "log",
+  "reward_scale": 1.0,
+  "drawdown_penalty_lambda": 0.0,
+  "cost_rate": 0.0005,
+  "cost_bps": 5.0,
+  "eval_test": true,
+  "env": {
+    "initial_cash": 100000.0,
+    "cost_rate": 0.0005,
+    "cost_rates_bps": [
+      0,
+      5,
+      10
+    ],
+    "liquidate_at_end": true,
+    "risk_free_rate_annual": 0.0,
+    "reward_mode": "log",
+    "reward_scale": 1.0,
+    "vix_regime_threshold": 20.0
+  },
+  "splits": {
+    "train": [
+      "2016-01-01",
+      "2022-12-31"
+    ],
+    "val": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "test_frozen": [
+      "2025-01-01",
+      "2026-12-31"
+    ]
+  },
+  "net_arch": [
+    64,
+    64
+  ],
+  "device": "cpu",
+  "algo_config": {
+    "learning_rate": 0.0003,
+    "n_steps": 512,
+    "batch_size": 64,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01
+  },
+  "diag_interval": 1000,
+  "parent_checkpoint": null
+}

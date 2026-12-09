@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-trading-bot"
+version = "0.1.0"
+description = "Single-asset SPY continuous position RL trading (SAC vs PPO and baselines)"
+readme = "READ.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "torch",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "gymnasium",
+    "stable-baselines3",
+    "yfinance",
+    "matplotlib",
+    "pyyaml",
+    "tensorboard",
+    "pyarrow",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
