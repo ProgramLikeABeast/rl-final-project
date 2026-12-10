@@ -18,7 +18,7 @@ A strictly causal daily portfolio-allocation environment (`SPY` vs. cash) compar
 │   ├── figures/              # Generated equity curves (validation/ and frozen_test/)
 │   └── runs/proposal/        # Saved checkpoints, daily logs, and summary CSV/JSON
 ├── requirements.txt
-└── final-report.pdf
+└── final-report-1.pdf
 ```
 
 ## Setup
