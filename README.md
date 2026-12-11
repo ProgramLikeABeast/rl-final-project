@@ -1,4 +1,4 @@
-# Splitting Money Between SPY and Cash with PPO and SAC
+# Manage Portfolio Position Size with PPO and SAC
 
 CS 5180 Final Project (Northeastern University, Fall 2026) — Yang Xu.
 
@@ -18,7 +18,7 @@ A strictly causal daily portfolio-allocation environment (`SPY` vs. cash) compar
 │   ├── figures/              # Generated equity curves (validation/ and frozen_test/)
 │   └── runs/proposal/        # Saved checkpoints, daily logs, and summary CSV/JSON
 ├── requirements.txt
-└── final-report-1.pdf
+└── final-report.pdf
 ```
 
 ## Setup
